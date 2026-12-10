@@ -1,0 +1,4 @@
+# Environment variables for production build
+VITE_SUPABASE_URL=https://euicmruujmojvskobtjx.supabase.co
+VITE_SUPABASE_ANON_KEY=sb_publishable_1Tw3t3Vt4gGecn4YBREX0g_49HU-pTx
+VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_1Tw3t3Vt4gGecn4YBREX0g_49HU-pTx

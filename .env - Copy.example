@@ -1,0 +1,15 @@
+# ==============================================================================
+# ENVIRONMENT VARIABLES CONFIGURATION - SEMOGA BRIDAL KATALOG
+# ==============================================================================
+# Petunjuk:
+# 1. Salin berkas ini ke `.env` (atau `.env.local`):
+#    cp .env.example .env
+# 2. Masukkan URL dan Anon Public Key dari project Supabase Anda.
+# 3. PERINGATAN: Jangan pernah memasukkan `service_role` secret key di sini!
+# ==============================================================================
+
+# Supabase Project URL (Ditemukan di Project Settings > API)
+VITE_SUPABASE_URL=https://your-project-id.supabase.co
+
+# Supabase Anonymous Public Key (Aman digunakan di browser client dengan RLS aktif)
+VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...

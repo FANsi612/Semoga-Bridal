@@ -1,0 +1,30 @@
+{
+  "name": "semoga-bridal-system",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/test-catalog-service.mjs && node tests/test-service-layer.mjs && node tests/test-uc02-negotiation.mjs && node tests/test-uc03-timeline.mjs && node tests/test-uc04-payment.mjs && node tests/test-uc05-vendor.mjs && node tests/test-uc06-catalog.mjs && node tests/test-uc07-finance.mjs && node tests/test-uc08-progress.mjs && node tests/test-vendor-magic-link.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.118.0",
+    "clsx": "^2.1.1",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.2",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.1.0"
+  }
+}

@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#FAF8F5] text-[#0B1325];
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F1EA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8B26E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C8A23A;
+}
+
+/* Glassmorphism & Luxury effects */
+.luxury-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(222, 209, 189, 0.5);
+  box-shadow: 0 10px 30px -10px rgba(11, 19, 37, 0.06);
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #111E38 0%, #1B2D50 50%, #0B1325 100%);
+}
+
+.gold-accent-gradient {
+  background: linear-gradient(135deg, #E5C26E 0%, #C8A23A 50%, #B38A30 100%);
+}
+
+.gold-subtle-gradient {
+  background: linear-gradient(135deg, #FCF8EE 0%, #F7EDD2 100%);
+}
+
+.royal-header-gradient {
+  background: linear-gradient(90deg, #0B1325 0%, #152542 50%, #1B2D50 100%);
+}
